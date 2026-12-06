@@ -1,32 +1,32 @@
 [{
     "key": 1,
-    "title": "Spring Boot Rest APIs Ultimate Course",
+    "title": "Zidio-Experience-Certificate",
     "imageSrc": "./assets/intern/Zidio-Experience-Certificate-ZID-V-C38C94F5467E_page-0001.jpg",
-    "description": "Spring Boot Rest APIs Ultimate Course",
+    "description": "This is a project made with complete Spring boot , Mysql,Postgresql ,React js.",
     "demo": "https://github.com/Jayanta66/",
     "source": "https://github.com/Jayanta66/"
   },
   {
     "key": 2,
-    "title": "GenAi(chatGPT)",
+    "title": "Zidio-Internship-Completion-Certificate",
     "imageSrc": "./assets/intern/Zidio-Internship-Completion-Certificate-ZID-V-4229AF101179_page-0001.jpg",
-    "description": "This is a project made with complete Microservices React js.",
+    "description": "This is a project made with complete Spring boot , Mysql,Postgresql ,React js.",
     "demo": "https://github.com/Jayanta66/",
     "source": "https://github.com/Jayanta66/"
   },
   {
     "key": 3,
-    "title": "ChatGPT for java developers",
+    "title": "Zidio-Training-Completion-Certificate",
     "imageSrc": "./assets/intern/Zidio-Training-Completion-Certificate-ZID-V-241775F41FF1_page-0001.jpg",
-    "description": "This is a project made with complete Spring Boot and React js.",
+    "description": "This is a project made with complete Spring boot , Mysql,Postgresql ,React js.",
     "demo": "https://github.com/Jayanta66/",
     "source": "https://github.com/Jayanta66/"
   },
   {
     "key": 4,
-    "title": "Spring Framwork",
+    "title": "Zidio-Offer",
     "imageSrc": "./assets/intern/Zidio-Offer-ZIDIOepHMza.png",
-    "description": "This is a project made with complete Spring Boot and React js.",
+    "description": "This is a project made with complete Spring boot , Mysql,Postgresql ,React js.",
     "demo": "https://github.com/Jayanta66/",
     "source": "https://github.com/Jayanta66/"
   },
